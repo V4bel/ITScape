@@ -44,6 +44,8 @@ Unlike the commonly published QEMU escapes, the bug lives in in-kernel KVM rathe
 
 For the detailed technical information, [see here](assets/write-up.md).
 
+An independent overview of the three-bug KVM Escape Trilogy: [Three 2026 KVM escapes lived in KVM's in-kernel emulation, not QEMU](https://ahmedmemon.io/posts/kvm-escape-trilogy-shadow-mmu/).
+
 > [!NOTE]
 > After reporting this vulnerability to linux-distros@vs.openwall.org, the agreed embargo has ended, so this ITScape document is now published. For the disclosure timeline, see the technical detail document.
 
